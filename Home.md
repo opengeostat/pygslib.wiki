@@ -1,7 +1,8 @@
-Welcome to the pygslib wiki!
+# PyGSLIB Wiki page
 
-This wiki page does not replace the user documentation. It is intended to document the development version and a good place to add notes that will be used later to extend the documentation.
+This wiki site does not replace the user documentation. It is intended to document the development version and it is a good place to add notes that will be used later to extend the documentation in compiled with [sphinx](www.sphinx-doc.org).
 
-Here you will also find useful articles explaining the theory and implementation of part of the code.
+Here you will also find useful technical articles explaining the theory and implementation of part of the code.
 
-A good place to start is the [prerequisites for windows users](Before-compiling-in-Windows), especially if you are windows user
+A good place to start:
+ - [Before compiling in Windows: instruction to install prerequisites to be able to compile `pygslib` in MS Windows](Before-compiling-in-Windows). You may want to ignore this page if you are planning to compile the code only in Linux or OX.
