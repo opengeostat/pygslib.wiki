@@ -4,4 +4,4 @@ This wiki page does not replace the user documentation. It is intended to docume
 
 Here you will also find useful articles explaining the theory and implementation of part of the code.
 
-A good place to start is the [prerequisites for windows users](Prerequisites for Windows), especially if you are windows user
+A good place to start is the [prerequisites for windows users](Before-compiling-in-Windows), especially if you are windows user
