@@ -2,7 +2,7 @@
 
 This page explains how to prepare prerequisites to compile `pygslib` for Python2.7 and Python3.6 in Windows. This is valid only for Python distribution compiled with MSC 64 bits, which are the one distributed in the [official python website](https://www.python.org/) and other popular distributions such as [Anaconda](https://www.anaconda.com/download/).
 
-> Compiling pygslib in OX and Linux is an easy task. All GNU compilers are installed by default and are fully compatible with most python distributions.
+> Compiling pygslib in OSX and Linux is an easy task. All GNU compilers are installed by default and are fully compatible with most python distributions.
 
 ## Update setuptools
 You may update setuptools before traying to compile pygslib. Try this `pip install --upgrade setuptools` or `conda update setuptools` if you are a `conda` user.
