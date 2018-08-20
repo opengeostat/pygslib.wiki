@@ -112,10 +112,10 @@ This may duplicate the `dll` files in the destination
 `python setup.py build` and `python setup.py install`.
 The solution is not very elegant but it works!
 
-*Important!* in windows you need to build the package before creating a
-distribution, otherwise the comand to copy dependence dll will not include
-this files in the distribution. For example, to create the wheels (required for)
-conda packages) you may need to run the commands:
+**Important!** in Windows you need to build the package before creating a
+distribution, otherwise the command to copy dependence \*.dll will not include
+theses files in the distribution. For example, to create the wheels (required for)
+conda packages) you may need to run these two commands:
 
 ``` cmd
 python setup.py build
