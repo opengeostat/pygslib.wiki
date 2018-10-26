@@ -6,7 +6,7 @@ To install pygslib use the command
 conda install pygslib -c opengeostat -c conda-forge
 ```
 
-Conda-forge channel is required get the package dependency ``ezdxf``. 
+Conda-forge channel is required to get the package dependency ``ezdxf``. 
 
 ## New anaconda and miniconda installations
 
