@@ -1,7 +1,9 @@
 Pygslib supports python 3.6 and 2.7. Python 3.7 is not supported yet because vtk for python 3.7 is not available in conda-forge or in anaconda cloud. 
 
 To install pygslib use the command 
-```conda install pygslib -c opengeostat -c conda-forge```
+
+``` terminal
+conda install pygslib -c opengeostat -c conda-forge```
 
 Conda-forge channel is required get the package dependency ``ezdxf``. 
 
