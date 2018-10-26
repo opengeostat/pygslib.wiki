@@ -62,9 +62,12 @@ Conda will install and upgrade pygslib dependencies:
     - bokeh
     - ezdxf
 
-## Installing some useful packages
+## Installing some useful python packages
 We recommend using pygslib with Jupyter Notebook or Lab. 
 ```
 conda install jupyter jupyterlab
 ```
+
+## Installing some useful non-python programs
+You may need Paraview to visualize drillholes and block models, it is available at https://www.paraview.org/download/
 
