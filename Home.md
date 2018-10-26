@@ -1,6 +1,6 @@
 # PyGSLIB Wiki
 
-This wiki site does not replaces the user documentation. It is intended to document the development version and it is a good place to add notes that will be used later to extend the documentation compiled with [sphinx](www.sphinx-doc.org).
+This wiki site does not replaces the user documentation. It is intended to document the development version and it is a good place to add notes that will be used later to extend the documentation, the one compiled with [sphinx](www.sphinx-doc.org).
 
 Please visit https://opengeostat.github.io/pygslib/ to get access to the official documentation.
 
