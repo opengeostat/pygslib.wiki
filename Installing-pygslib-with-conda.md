@@ -1,6 +1,19 @@
 ## Preliminaries
 Pygslib is distributed as a conda package and is available for Windows, Linux and macOS. It supports 64 bits Python 3.6 and 2.7. Python 3.7 is not supported yet because vtk, a key dependency of pygslib, is not available in conda-forge or in anaconda cloud for this python version. 
 
+## Quick Guide: Installing PyGSLB with Miniconda
+This is the fastest and easier way to install pygslib for user without other python distributions, including preexisting Anaconda or Miniconda installations.  
+ 1. Go to [https://conda.io/miniconda.html](https://conda.io/miniconda.html) and download Miniconda:
+    - for windows users https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
+    - for linux users https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+    - for mac users https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+
+
+
+    This distributions have Python 3.7 but PyGSLIB only support Python 3.6 and you will need to downgrade python
+ 2. Downgrade  
+ 
+
 ## Do I have conda? 
 To see if you have a conda distribution open a terminal (linux/macOS) or a command prompt (windows) and type any of the commands
 
