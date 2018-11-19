@@ -4,19 +4,19 @@ Pygslib is distributed as a conda package and is available for Windows, Linux an
 # Quick Guide: Installing PyGSLB with Miniconda
 This is the fastest and easier way to install pygslib for user ***without other python distributions***, including pre-existing Anaconda or Miniconda installations.  
  1. **Go to [https://conda.io/miniconda.html](https://conda.io/miniconda.html) and download Miniconda**:
-    - for windows users https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
-    - for linux users https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-    - for mac users https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+    - for MS Windows users https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
+    - for Linux users https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+    - for Mac OS users https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 
-    Excecute the installer and follow the instructions until you get this windows.
+    Execute the installer and follow the instructions until you get this window.
 
     ![Add Anaconda to the Path](images/fig1.PNG 'Add Anaconda to the Path')
 
-    Check the option of adding anaconda to the path if you want to get better access to the program from anywhere in your computer and you don't have another "important" python distribution. This will facilitate a lot the work with python.
+    Check the option of adding anaconda to the path if you want to get better access to the program from anywhere in your computer and you don't have another "important" python distribution. This will facilitate a lot of the work with python.
 
  2. **Downgrade Python to the version 3.6**
 
-    This miniconda distribution comes with Python 3.7 but PyGSLIB only support Python 3.6 and you will need to downgrade Python. Open a terminal and type: `conda install python=3.6` and press `enter`
+    This Miniconda distribution comes with Python 3.7 but pygslib only supports Python 3.6 and you will need to downgrade Python. Open a terminal and type: `conda install python=3.6` and press `enter`
 
      ![Downgrade Python](images/fig2.PNG 'Downgrade Python')
 
@@ -40,7 +40,13 @@ This is the fastest and easier way to install pygslib for user ***without other 
 
     At this point we recommend using Chrome, Safari, or Firefox as default browser, IE explorer is not supported and is problematic...  
 
-    Download [this demo](Demos/Demo1.7z) and unpack the file into a working directory, for example `~/Desktop/Demo1`. Open a terminal inside this directory and type `jupyter notebook`
+    Download [this demo](Demos/Demo1.7z) and unpack the file into a working directory, for example `~/Desktop/Demo1`.
+
+    Open a terminal inside this directory, for example by typing `cmd` in the address bar of he windows explorer, as shown in the image below.
+
+    ![Test Pygslib](images/fig11.PNG 'Test Pygslib')
+
+    Then, type in the terminal the command `jupyter notebook`
 
     ![Test Pygslib](images/fig6.PNG 'Test Pygslib')
 
@@ -58,7 +64,7 @@ This is the fastest and easier way to install pygslib for user ***without other 
 
     ![Test Pygslib](images/fig9.PNG 'Test Pygslib')
 
-    If you get an error please descrive it here:
+    If you get an error please describe it here:
 
     https://github.com/opengeostat/pygslib/issues
 
@@ -109,7 +115,7 @@ In Linux or macOS
 conda source activate py3.6
 ```
 
-You will see somethin like this
+You will see something like this
 
 ```
 (py3.6) C:\Users\AMartinez\Desktop\Demo1\>
