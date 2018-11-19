@@ -91,7 +91,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 
 # Installing pygslib on a virtual environment
-This is a good option if you already have Anaconda or Miniconda with a non-compatible Python version. A virtual environment is just an isolated python installation where you can safely install new python packages without braking dependencies.  
+This is a good option if you already have Anaconda or Miniconda with a non-compatible Python version. A virtual environment is just an isolated python installation where you can safely install new python packages without breaking dependencies.  
 
 To create a python environment open a terminal and type
 
