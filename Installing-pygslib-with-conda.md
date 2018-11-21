@@ -46,9 +46,11 @@ This is the fastest and easier way to install pygslib for user ***without other 
 
     ![Test Pygslib](images/fig11.PNG 'Test Pygslib')
 
-    Then, type in the terminal the command `jupyter notebook`. Here we are assuming that you have already Jupyter, if not please install it using the comand `conda install jupyter` 
+    Then, type in the terminal the command `jupyter notebook`. 
 
     ![Test Pygslib](images/fig6.PNG 'Test Pygslib')
+
+    **Note**: Here we are assuming that you have already Jupyter, if not please install it using the command `conda install jupyter` and try again. 
 
     This will open a Jupyter Notebook dashboard in your browser
 
