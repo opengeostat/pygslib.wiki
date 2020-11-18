@@ -28,7 +28,9 @@ including pre-existing Anaconda or Miniconda installations.
 
      The entire process will take few minutes
 
-> it is recommended using a virtual environment using the command `conda create --name <your preferred env name> python=3.8`
+> it is recommended using virtual environments to avoid braking existing conda installations.  
+To create a virtual environment, use the command `conda create --name <your preferred env name> python=3.8`
+and activate it with `conda activate <your preferred env name>`
 
  2. **Install PyGSLB**
 
@@ -146,10 +148,10 @@ Note that conda-forge channel is required to get the package dependency ``ezdxf`
 Conda will install and upgrade pygslib dependencies:
   - python
   - numpy
-  - pandas >=0.17
+  - pandas 
   - matplotlib
   - scipy
-  - vtk  >=7.1
+  - vtk 
   - ipython
   - colour
   - bokeh
