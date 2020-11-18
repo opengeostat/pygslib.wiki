@@ -1,22 +1,24 @@
 # Preliminaries
-Pygslib is distributed as a conda package and is available for Windows, Linux and macOS. It supports 64 bits Python 3.6 and 2.7. Python 3.7 is not supported yet because vtk, a key dependency of pygslib, is not available in conda-forge or in anaconda cloud for this python version.
+Pygslib is distributed as a conda package and is available for Windows, Linux and macOS. 
+The conda package only supports Python 3.8 (64 bits).
 
 # Quick Guide: Installing PyGSLB with Miniconda
-This is the fastest and easier way to install pygslib for user ***without other python distributions***, including pre-existing Anaconda or Miniconda installations.  
- 1. **Go to [https://conda.io/miniconda.html](https://conda.io/miniconda.html) and download Miniconda**:
-    - for MS Windows users https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
-    - for Linux users https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-    - for Mac OS users https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+This is the fastest and easier way to install pygslib for user ***without other python distributions***, 
+including pre-existing Anaconda or Miniconda installations.
+  
+ 1. Go to [https://conda.io/miniconda.html](https://conda.io/miniconda.html) and download Miniconda 64 bits for Python 3.8
 
     Execute the installer and follow the instructions until you get this window.
 
     ![Add Anaconda to the Path](images/fig1.PNG 'Add Anaconda to the Path')
 
-    Check the option of adding anaconda to the path if you want to get better access to the program from anywhere in your computer and you don't have another "important" python distribution. This will facilitate a lot of the work with python.
+    Check the option of adding anaconda to the path if you want to get better access to the program from 
+	anywhere in your computer and you don't have another "important" python distribution. This will 
+	facilitate a lot of the work with python.
 
- 2. **Downgrade Python to the version 3.6**
+ 2. **Downgrade Python to the version 3.8**
 
-    This Miniconda distribution comes with Python 3.7 but pygslib only supports Python 3.6 and you will need to downgrade Python. Open a terminal and type: `conda install python=3.6` and press `enter`
+    If Miniconda comes with Python version over 3.8 you will need to downgrade Python. Open a terminal and type: `conda install python=3.8` and press `enter`
 
      ![Downgrade Python](images/fig2.PNG 'Downgrade Python')
 
@@ -25,6 +27,8 @@ This is the fastest and easier way to install pygslib for user ***without other 
      ![Downgrade Python](images/fig3.PNG 'Downgrade Python')
 
      The entire process will take few minutes
+
+> it is recommended using a virtual environment using the command `conda create --name <your preferred env name> python=3.8`
 
  2. **Install PyGSLB**
 
@@ -38,11 +42,11 @@ This is the fastest and easier way to install pygslib for user ***without other 
 
  2. **Testing the installation**
 
-    At this point we recommend using Chrome, Safari, or Firefox as default browser, IE explorer is not supported and is problematic...  
+    At this point, we recommend using Chrome, Safari, or Firefox as default browser, IE explorer is not supported and is problematic...  
 
-    Download [this demo](Demos/Demo1.7z) and unpack the file into a working directory, for example `~/Desktop/Demo1`.
+    Download [this demo](Demos/Demo1.7z) and unpack the file into a working directory, for example, `~/Desktop/Demo1`.
 
-    Open a terminal inside this directory, for example by typing `cmd` in the address bar of he windows explorer, as shown in the image below.
+    Open a terminal inside this directory, for example, by typing `cmd` in the address bar of windows explorer, as shown in the image below.
 
     ![Test Pygslib](images/fig11.PNG 'Test Pygslib')
 
@@ -50,7 +54,7 @@ This is the fastest and easier way to install pygslib for user ***without other 
 
     ![Test Pygslib](images/fig6.PNG 'Test Pygslib')
 
-    **Note**: Here we are assuming that you have already Jupyter, if not please install it using the command `conda install jupyter` and try again. 
+    **Note**: Here we are assuming that you already have Jupyter, if not, please install it using the command `conda install jupyter` and try again. 
 
     This will open a Jupyter Notebook dashboard in your browser
 
@@ -79,7 +83,7 @@ Just install the program, open it, and drag and drop files with extension `*.vtu
 ![Test Pygslib](images/fig10.PNG 'Test Pygslib')
 
 # Do I have conda?
-To see if you have a conda distribution open a terminal (linux/macOS) or a command prompt (windows) and type any of the commands
+To see if you have a conda distribution, open a terminal (linux/macOS) or a command prompt (windows) and type any of the commands
 
 ```
 where conda
@@ -101,20 +105,20 @@ Type "help", "copyright", "credits" or "license" for more information.
 # Installing pygslib on a virtual environment
 This is a good option if you already have Anaconda or Miniconda with a non-compatible Python version. A virtual environment is just an isolated python installation where you can safely install new python packages without breaking dependencies.  
 
-To create a python environment open a terminal and type
+To create a python environment, open a terminal and type
 
 ```
-conda create -n py3.6 python=3.6
+conda create -n py3.8 python=3.8
 ```
 To use the environment in windows type
 
 ```
-conda activate py3.6
+conda activate py3.8
 ```
 In Linux or macOS
 
 ```
-conda source activate py3.6
+conda source activate py3.8
 ```
 
 You will see something like this
@@ -123,13 +127,13 @@ You will see something like this
 (py3.6) C:\Users\AMartinez\Desktop\Demo1\>
 ```
 
-here the environment active is shown in parenthesis, in this case `(py3.6)`
+here the environment active is shown in parenthesis, in this case `(py3.8)`
 
-For more information on virtual environments visit https://conda.io/docs/user-guide/tasks/manage-environments.html
+For more information on virtual environments, visit https://conda.io/docs/user-guide/tasks/manage-environments.html
 
 ## Installing pygslib in a python environment or in exiting conda distributions
 
-To install pygslib use the command, as shown above
+To install pygslib, use the command as shown above.
 
 ```
 conda install pygslib -c opengeostat -c conda-forge
