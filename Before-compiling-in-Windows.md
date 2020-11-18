@@ -23,8 +23,7 @@ Any Python package with compiled code may match the Python interpreter used.
  However, the compilation of your modules can be with alternative compilers such as GNU GCC and gfortran.
 
 Check requirements in [the official python wiki][baf5aab0]. You may want to
-install the compact version Visual C++ 9.0 to compile pygslib for Python
-2.7 and Visual C++ 14.0 to compile pygslib for Python 3.6.
+install the compact version Visual C++ 14.0 to compile pygslib for Python 3.8.
 
 ## Installing MSVC compiler for Python 3.8
 Install the community version of [Microsoft Build Tools for Visual Studio 2017](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017).
