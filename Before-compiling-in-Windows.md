@@ -9,7 +9,7 @@ distributions such as [Anaconda](https://www.anaconda.com/download/).
 > Compiling pygslib in Linux is an easy task. All GNU compilers
 are installed by default and are fully compatible with most python distributions.
 
-> Compiling pygslib in Mac is not that easy anymore. You will require gfortran_osx-64, available as a python package, and mac XCODE. 
+> Compiling pygslib in Mac is not that easy anymore. You will require gfortran_osx-64, available as a conda package, and mac XCODE. 
 
 ## Update setuptools
 You may update setuptools before traying to compile pygslib. Try this
