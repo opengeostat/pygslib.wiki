@@ -36,14 +36,10 @@ sure your compiler uses the right libgfortran version if you are planning to dis
 the code. For example, pygslib v 0.0.0.6.3 uses the conda package m2w64-gcc-libgfortran 
 as a dependency; this contains libgfortran-3.dll. I used Mingw-64 compiler x86_64-6.4.0-posix-seh. 
 Mingw-64 version 7 and above may contain libgfortran-4.dll, so you have to make sure you use the 
-right version of Mingw-64 to compile pygslib. 
+right version of Mingw-64 to compile pygslib. Mingw-64 is available at [Mingw-w64 oficial page][caf5aab0].
 
 > Broken dependencies of the Fortran compiled code produce a `DLL load failed` error. You can 
 use Dependencies_x64 (for Windows) program to find the missing DLL. 
-
-Go to the [Mingw-w64 oficial page][caf5aab0], download and install Mingw-64.
-Make sure to select the distribution compatible with Python 3.6 and 2.7
-distributions during installation, for example, `x86_64-6.4.0-posix-seh`
 
 Make sure the path to `mingw64\bin\` is in the windows system environment variable
 `PATH`. There are two ways of testing this:
