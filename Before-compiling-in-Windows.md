@@ -1,5 +1,17 @@
 # Compiling pygslib in windows
 
+
+***
+Note: The explanation below is obsolete. The easy way to compile in Windows in August 2022 is installing Miniconda and running the following commands
+```
+conda create --name pygslib-build python=3.9
+conda activate pygslib-build
+conda install cython setuptools numpy VC=14 vs2015_runtime libpython pytest m2w64-toolchain numpy pandas matplotlib scipy vtk colour bokeh ezdxf jupyter jupyterlab ipython
+```  
+Note that `m2w64-toolchain` contains gfortran and libgfortran. Other key libraries are `VC=14`,  `vs2015_runtime`, and libpython.
+***
+
+
 This page explains how to prepare prerequisites to compile `pygslib` for
 Python3.8 in Windows. The support for older Python versions is now dropped. This is valid only for Python distribution
 compiled with MSC 64 bits, which are the one distributed in the
